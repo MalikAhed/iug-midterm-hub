@@ -1,7 +1,5 @@
-# IUG Midterm Study Hub
+# IUG Computer Engineering Study Hub
 
-Lightweight static midterm edition: five subjects, 14-day plan, original question crops, worked explanations, slides and lecture links. Open the website in a browser; progress is saved locally on each student's device.
+The finals planner and midterm archive include assigned practice, worked explanations and lecture links. Open Settings to switch between Classic and Focus. Progress is saved in your browser. Course resources hosted on Moodle may require an IUG sign-in.
 
-GitHub Pages uses the included static-site workflow to publish the root of main. Set Settings → Pages → Source to GitHub Actions. Students do not need an installation, ZIP download, account, backend or API key.
-
-The full authoring workspace remains local. Run npm run package:midterm there to regenerate this edition.
+GitHub Pages publishes the static site from main. Run `npm run package:hub` in the authoring workspace to update this release.
