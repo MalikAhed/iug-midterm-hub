@@ -1,3 +1,5 @@
 # Try computer engineering
 
-A self-paced introduction with a short video and two practice questions each day. Progress is saved in your browser.
+Start with the self-paced, 10-day beginner course, or open the full daily plan for more videos and practice. Progress is saved in your browser.
+
+GitHub Pages publishes the static site from main. Run `npm run package:hub` in the authoring workspace to update this release.
